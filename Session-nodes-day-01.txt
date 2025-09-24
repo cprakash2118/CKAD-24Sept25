@@ -1,0 +1,14 @@
+#Point-01:-
+Product - Kubernetes (k8s)
+Version - 1.32/33/34 
+Documentation for reference:-
+ - https://kubernetes.io/docs/
+ - https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
+ - https://kubernetes.io/docs/setup/production-environment/container-runtimes/
+ - PDF for CKAD.
+ - As of now - https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
+
+https://github.com/cprakash2118/CKAD-24Sept25
+
+
+
