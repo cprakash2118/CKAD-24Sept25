@@ -5,10 +5,57 @@ Documentation for reference:-
  - https://kubernetes.io/docs/
  - https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
  - https://kubernetes.io/docs/setup/production-environment/container-runtimes/
+https://github.com/cprakash2118/CKAD-24Sept25
+
+
+#Point-02:- TOC 
  - PDF for CKAD.
  - As of now - https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
+ - https://github.com/cprakash2118/network-policy
+ - https://github.com/cprakash2118/CKS-UseCases
 
-https://github.com/cprakash2118/CKAD-24Sept25
+#Point-03:- Basic concepts and k8s Architecture.
+- Containerization:-
+  - via Container Engine [podman/docker/rocket/crio/containerd etc ; Manual way to manage Containers]
+  - via Container Orchetration [Automated way to manage Containers via k8s]
+    FYI- It also use Container Engine like crio/containerd etc.
+
+Example:-
+app01-Java based application 
+app02-Python based application 
+app03-nodeJS based application 
+app04-php based application
+
+Case-01:- Deploy on Physical Machine.
+- PM-server-01 -> RHEL9/SUSE15 (Enterprise Linux OS - Server).
+- Deployed all applications
+- Updated nodeJS based application - Along with this custom shared libs/bins also updated.
+- Now MIght be Java/PHP/Python based application not working.
+Solution:-
+PM-server-01/02/03/04 - Deploy all application seperatel.
+Cost high (Cooling/Power System ; DC Resources, DC size etc).
+
+Case-02:- Deploy on Virtual Machine (Virtulization) 
+PM-server-01 -> VM1;VM2;VM3;VM4 [Manager/Host - Vcenter/ESXi, RHV-M/RHV etc]
+
+Case-03:- Deploy on  Containers (Containerization).
+PM/VM - N number of COntainers (Each container are running indenpendtly)
+
+******************
+KubeVirt - Managed by CNCF 
+- Kubernetes + Virtulization
+- https://www.cncf.io/projects/kubevirt/
+*******************
+
+Updated image -> IMages (Registry) + Software code (git repo)
+Container - use this updated image and deploy the application (Which is on your git repo).
+FYI- Packaged image as application 
+
+Workload - Container (POD), ReplicaSet, Deployment, DaemonSet, StatefulSet, jobs, Cron Jobs, ConfigMap, Secret.
+
+
+
+
 
 
 
